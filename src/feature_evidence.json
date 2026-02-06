@@ -1,0 +1,24 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-the-user-facing-marketing-copy-phrase-quality-education-with-the-exact-requested-text-quality-eduaction-sice-25-years-wherever-it-appears-on-the-site-including-the-hero-section-tagline-badge-and-any-related-hero-image-alt-text",
+      "featureTitle": "Replace the user-facing marketing copy phrase \"quality education\" with the exact requested text \"quality eduaction sice 25 years\" wherever it appears on the site (including the Hero section tagline/badge and any related hero image alt text).",
+      "files": [
+        "frontend/src/components/marketing/sections/FeeScheduleSection.tsx",
+        "frontend/src/components/marketing/sections/HeroSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

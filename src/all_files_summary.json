@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no backend logic.",
+  "feature_evidence.json": "Report describing a feature update replacing the phrase 'quality education' across specific frontend files.",
+  "frontend-file-summaries.txt": "Prewritten summaries of various frontend files for build reference.",
+  "frontend/index.css": "Global Tailwind base setup defining theme variables for light and dark modes.",
+  "frontend/index.html": "Basic HTML shell mounting the React app and loading main.tsx.",
+  "frontend/src/App.tsx": "Root React component wiring navigation refs and rendering all marketing sections.",
+  "frontend/src/components/marketing/Footer.tsx": "Footer displaying copyright, heart icon, and caffeine.ai attribution.",
+  "frontend/src/components/marketing/sections/AboutTeachersSection.tsx": "Section introducing two teachers using TeacherCard components.",
+  "frontend/src/components/marketing/sections/ContactUsSection.tsx": "Contact section providing phone, WhatsApp link, and info cards.",
+  "frontend/src/components/marketing/sections/CourseStructureSection.tsx": "Presents the course structure with junior and senior class details, subjects, and teacher info using styled cards.",
+  "frontend/src/components/marketing/sections/FeeScheduleSection.tsx": "Displays a fee schedule with monthly pricing for class groups in both table and mobile-friendly layouts.",
+  "frontend/src/components/marketing/sections/HeroSection.tsx": "Renders the landing hero section with headline, features, and enrollment CTAs alongside a hero image.",
+  "frontend/src/components/marketing/TeacherCard.tsx": "Reusable card showing a teacher’s avatar, details, and subject badges.",
+  "frontend/src/components/marketing/TopNav.tsx": "Sticky navigation bar with scroll detection, mobile menu, and section navigation.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages a backend actor based on Internet Identity, refreshing dependent queries when the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an authentication context using Internet Identity, handling login, identity loading, and state management.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file indicating no backend queries are used.",
+  "frontend/src/index.css": "Defines Tailwind base styles, color variables, dark mode values, and utility classes for layout and design.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with query and identity providers and loading global styles.",
+  "frontend/tailwind.config.js": "Tailwind CSS config enabling dark mode, custom colors, typography, container queries, animations, and extended theme settings. It registers plugins and defines design tokens like colors, font families, shadows, and keyframes.",
+  "project_state.json": "Project state metadata describing the Study Centre website, including features, requirements, design notes, and known issues. It tracks versioning and fix requests for the site's content and structure."
+}

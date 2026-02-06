@@ -1,0 +1,28 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update hero tagline copy across marketing site",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Replace all user-facing occurrences of the phrase \"quality education\" with the exact requested text \"quality eduaction sice 25 years\", including hero badge/tagline and hero image alt text.",
+      "acceptanceCriteria": [
+        "Hero section badge/tagline displays exactly: \"quality eduaction sice 25 years\".",
+        "Any occurrences of the phrase \"quality education\" in user-facing copy on the page are replaced with \"quality eduaction sice 25 years\".",
+        "Hero image alt text no longer contains the phrase \"quality education\"."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/marketing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Update the Hero badge/tagline text to exactly \"quality eduaction sice 25 years\" and adjust the hero image alt text to ensure it no longer contains the phrase \"quality education\" (including capitalization variants)."
+        },
+        {
+          "path": "frontend/src/components/marketing/sections/FeeScheduleSection.tsx",
+          "operation": "modify",
+          "description": "Replace the user-facing copy occurrence of \"quality education\" in the Fee Schedule section intro sentence with the exact requested text \"quality eduaction sice 25 years\"."
+        }
+      ]
+    }
+  ]
+}

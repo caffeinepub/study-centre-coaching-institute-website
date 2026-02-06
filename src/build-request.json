@@ -1,0 +1,47 @@
+{
+  "kind": "build_request",
+  "title": "Update hero tagline copy to requested phrase",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Replace the user-facing marketing copy phrase \"quality education\" with the exact requested text \"quality eduaction sice 25 years\" wherever it appears on the site (including the Hero section tagline/badge and any related hero image alt text).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "replace quality education to quality eduaction sice 25 years"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section badge/tagline displays exactly: \"quality eduaction sice 25 years\".",
+        "Any occurrences of the phrase \"quality education\" in user-facing copy on the page are replaced with \"quality eduaction sice 25 years\".",
+        "Hero image alt text no longer contains the phrase \"quality education\"."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui or any paths listed in frontend.immutablePaths.",
+    "Keep the app as a single-page marketing site; no backend changes are required for this copy update."
+  ],
+  "nonGoals": [
+    "Adding online enrollment or any new forms/workflows.",
+    "Changing the site’s layout, navigation, or visual theme beyond the requested text update."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

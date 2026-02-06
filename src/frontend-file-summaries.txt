@@ -1,0 +1,14 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for Study Centre's soft blue/white/yellow academic palette, including custom utility classes for consistent section padding and container spacing.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Study Centre's academic color palette (soft blues, whites, yellows), custom font stack with Inter, and additional utilities for shadows and spacing.",
+  "frontend/src/App.tsx": "Main application component that orchestrates the single-page marketing layout with smooth scroll navigation between Hero, About Teachers, Course Structure, Fee Schedule, and Contact sections using refs with proper nullable type handling.",
+  "frontend/src/components/marketing/TopNav.tsx": "Sticky navigation header with responsive mobile menu, Study Centre branding with graduation cap icon, and smooth scroll links to all page sections.",
+  "frontend/src/components/marketing/sections/HeroSection.tsx": "Hero section featuring Study Centre welcome message with badge displaying \"quality eduaction sice 25 years\", key features with icons, prominent \"Enroll Now\" CTA button, and hero image with decorative gradient background.",
+  "frontend/src/components/marketing/sections/AboutTeachersSection.tsx": "Teacher profiles section displaying cards for Suryaprakash Sir and Prshanti Mam with their specialties, classes taught, and subject coverage.",
+  "frontend/src/components/marketing/TeacherCard.tsx": "Reusable teacher profile card component with avatar, name, specialty, class range, subjects taught as badges, and description.",
+  "frontend/src/components/marketing/sections/CourseStructureSection.tsx": "Course structure section with two cards showing Junior (Classes 1-5) and Senior (Classes 6-10) curriculum breakdown with teacher assignments.",
+  "frontend/src/components/marketing/sections/FeeScheduleSection.tsx": "Fee schedule section with responsive table/stacked layout showing monthly fees for each class pair (1-2 through 9-10) and included benefits, with updated tagline \"quality eduaction sice 25 years\".",
+  "frontend/src/components/marketing/sections/ContactUsSection.tsx": "Contact section prominently displaying phone number 9839563272 with call and WhatsApp buttons, additional info cards, and enrollment CTA.",
+  "frontend/src/components/marketing/Footer.tsx": "Simple footer with copyright notice and caffeine.ai attribution with heart icon.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as the backend has no methods; all website content is static."
+}

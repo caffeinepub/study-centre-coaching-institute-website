@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Website for \"Study Centre\" Coaching Institute: a clean, academic, trustworthy marketing site with hero/CTA, teacher profiles, course structure, fee schedule table, and contact with WhatsApp integration.",
+  "architectural_notes": [
+    "Use a clean, academic visual theme with a soft blue/white/yellow palette and clear typography.",
+    "Include WhatsApp click-to-chat integration from the Contact section."
+  ],
+  "known_issues": [
+    "Update site tagline/marketing copy: replace \"quality education\" with \"quality eduaction sice 25 years\" (as requested text)."
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-build-a-responsive-single-page-marketing-website-for-study-centre-coaching-institute-with-clear-navigation-to-these-sections-hero-about-the-teachers-course-structure-fee-schedule-and-contact-us",
+      "title": "Build a responsive single-page marketing website for \"Study Centre\" Coaching Institute with clear navigation to these sections: Hero, About the Teachers, Course Structure, Fee Schedule, and Contact Us.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-hero-section-with-a-warm-welcome-headline-for-study-centre-and-a-primary-call-to-action-button-labeled-enroll-now-that-scrolls-to-or-focuses-the-contact-us-section",
+      "title": "Implement the Hero section with a warm welcome headline for \"Study Centre\" and a primary call-to-action button labeled \"Enroll Now\" that scrolls to (or focuses) the Contact Us section.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-about-the-teachers-section-with-two-short-profile-cards-1-suryaprakash-sir-mathematics-science-specialist-classes-6-10-and-2-prshanti-mam-language-primary-specialist-classes-1-5-all-primary-subjects-classes-6-10-hindi-and-english",
+      "title": "Add an \"About the Teachers\" section with two short profile cards: (1) Suryaprakash Sir — Mathematics/Science specialist (Classes 6–10), and (2) Prshanti Mam — Language & Primary specialist (Classes 1–5 all primary subjects; Classes 6–10 Hindi and English).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-course-structure-section-that-clearly-breaks-down-subjects-offered-for-junior-classes-1-5-and-senior-classes-6-10-including-which-teacher-teaches-which-subjects-for-senior-batches",
+      "title": "Add a \"Course Structure\" section that clearly breaks down subjects offered for Junior (Classes 1–5) and Senior (Classes 6–10), including which teacher teaches which subjects for Senior batches.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-fee-schedule-section-with-a-clean-easy-to-read-monthly-fees-table-using-the-provided-pricing-scale-class-1-2-500-class-3-4-700-class-5-6-900-class-7-8-1100-class-9-10-1300",
+      "title": "Add a \"Fee Schedule\" section with a clean, easy-to-read monthly fees table using the provided pricing scale: Class 1–2: 500; Class 3–4: 700; Class 5–6: 900; Class 7–8: 1100; Class 9–10: 1300.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-us-section-that-prominently-displays-phone-number-9839563272-and-includes-a-whatsapp-contact-button-that-opens-whatsapp-chat-for-that-number-using-a-wa-me-link",
+      "title": "Add a \"Contact Us\" section that prominently displays phone number 9839563272 and includes a WhatsApp contact button that opens WhatsApp chat for that number using a wa.me link.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-clean-academic-trustworthy-visual-design-using-a-palette-of-soft-blues-whites-and-yellows-consistently-across-typography-buttons-section-backgrounds-and-accents",
+      "title": "Apply a clean, academic, trustworthy visual design using a palette of soft blues, whites, and yellows consistently across typography, buttons, section backgrounds, and accents.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-the-required-static-images-in-the-frontend-stored-under-frontend-public-assets-generated-and-use-them-in-the-corresponding-sections-of-the-page",
+      "title": "Generate and include the required static images in the frontend (stored under frontend/public/assets/generated) and use them in the corresponding sections of the page.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-user-facing-marketing-copy-phrase-quality-education-with-the-exact-requested-text-quality-eduaction-sice-25-years-wherever-it-appears-on-the-site-including-the-hero-section-tagline-badge-and-any-related-hero-image-alt-text",
+      "title": "Replace the user-facing marketing copy phrase \"quality education\" with the exact requested text \"quality eduaction sice 25 years\" wherever it appears on the site (including the Hero section tagline/badge and any related hero image alt text).",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create core website structure/sections: Hero (\"Enroll Now\" CTA), About Teachers, Course Structure (Junior 1–5 / Senior 6–10), Fee Schedule, Contact Us",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement faculty & subjects content: Prshanti Mam (Classes 1–5 all subjects; Classes 6–10 Hindi/English) and Suryaprakash Sir (Classes 6–10 Mathematics/Science)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add monthly fees pricing table: 1–2: 500; 3–4: 700; 5–6: 900; 7–8: 1100; 9–10: 1300",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Contact section with prominent phone number (9839563272) and a WhatsApp integration button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Apply design aesthetic: clean academic look with soft blues, whites, and yellows",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Study Centre Coaching Institute Website",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
